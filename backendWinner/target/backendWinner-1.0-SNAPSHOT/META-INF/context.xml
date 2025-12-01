@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/backendWinner">
+  <Resource auth="Container" driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver" maxActive="20" maxIdle="10" maxWait="-1" name="gym" password="Jhonain_321" type="javax.sql.DataSource" url="jdbc:sqlserver://localhost:1433;databaseName=GymManager;encrypt=true;trustServerCertificate=true;" username="sa"/>
+</Context>

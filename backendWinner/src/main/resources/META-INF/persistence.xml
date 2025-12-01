@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+  <!-- Define Persistence Unit -->
+  <persistence-unit name="BackendWinner" transaction-type="RESOURCE_LOCAL">
+    <class>Entidades.Entrenador</class>
+    <class>Entidades.Socio</class>
+    <class>Entidades.Rutina</class>
+    <class>Entidades.Ejercicio</class>
+    <class>Entidades.DetalleRutina</class>
+    <class>Entidades.TipoMembresia</class>
+    <class>Entidades.Persona</class>
+    <class>Entidades.Asistencia</class>
+    <class>Entidades.Users</class>
+    <class>Entidades.TipoPago</class>
+    <class>Entidades.Pagos</class>
+    <class>Entidades.EstadoPago</class>
+    <properties>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:sqlserver://localhost:1433;databaseName=GymManager;encrypt=true;trustServerCertificate=true "/>
+      <property name="jakarta.persistence.jdbc.user" value="sa"/>
+      <property name="jakarta.persistence.jdbc.driver" value="com.microsoft.sqlserver.jdbc.SQLServerDriver"/>
+      <property name="jakarta.persistence.jdbc.password" value="Jhonain_321"/>
+    </properties>
+  </persistence-unit>
+</persistence>
